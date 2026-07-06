@@ -1,0 +1,6 @@
+{
+  "name": "OmniMind AI",
+  "description": "An advanced AI assistant that codes, generates images, processes files, and helps with homework, built with a beautiful adaptive interface for mobile, tablet, and PC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
